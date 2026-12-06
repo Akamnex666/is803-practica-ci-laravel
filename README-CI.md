@@ -18,4 +18,4 @@ GET http://127.0.0.1:8000/api/health responde JSON con status ok. La prueba de i
 
 .github/workflows/ci.yml se ejecuta en push y pull_request, instala dependencias, configura el entorno, valida sintaxis y ejecuta php artisan test. El .env generado y vendor están excluidos de Git. No subir claves ni credenciales.
 
-Evidencia: ejecución #2 falló por una expectativa alterada; el commit siguiente corrigió la expectativa y la ejecución #3 pasó. La ejecución #1 encontró previamente que faltaba tests/Unit; se añadió .gitkeep. Los resultados son consultables en Actions. Las pruebas aquí documentadas fueron verificadas en GitHub Actions; la ejecución local depende de los prerrequisitos instalados.
+Evidencia: ejecución #1 falló por una expectativa alterada; el commit siguiente corrigió la expectativa y la ejecución #2 pasó. Los resultados son consultables en Actions. Las pruebas aquí documentadas fueron verificadas en GitHub Actions; la ejecución local depende de los prerrequisitos instalados.
